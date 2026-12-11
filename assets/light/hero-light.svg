@@ -1,52 +1,150 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 366" width="100%" height="100%">
   <defs>
-    <linearGradient id="bgGradLight" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="55%" stop-color="#FAF7FF" />
-      <stop offset="100%" stop-color="#F2EAFF" />
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#120E24" />
+      <stop offset="55%" stop-color="#0D0B1A" />
+      <stop offset="100%" stop-color="#181033" />
     </linearGradient>
-    <linearGradient id="purpleAccentLight" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#6D28D9" />
-      <stop offset="55%" stop-color="#7C3AED" />
-      <stop offset="100%" stop-color="#2563EB" />
-    </linearGradient>
-    <linearGradient id="cubeTopLight" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#A855F7" />
-      <stop offset="100%" stop-color="#7C3AED" />
-    </linearGradient>
-    <linearGradient id="cubeLeftLight" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#6D28D9" />
-      <stop offset="100%" stop-color="#4C1D95" />
-    </linearGradient>
-    <linearGradient id="cubeRightLight" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#3B82F6" />
-      <stop offset="100%" stop-color="#1D4ED8" />
-    </linearGradient>
-    <radialGradient id="coreGlowLight" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.16" />
-      <stop offset="65%" stop-color="#2563EB" stop-opacity="0.05" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+
+    <radialGradient id="dockGlow" cx="77%" cy="53%" r="36%">
+      <stop offset="0%" stop-color="#A371F7" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#6D28D9" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0D0B1A" stop-opacity="0" />
     </radialGradient>
-    <pattern id="gridLight" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#7C3AED" stroke-opacity="0.06" stroke-width="1" />
+
+    <linearGradient id="warpTrailGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="45%" stop-color="#A371F7" stop-opacity="0.55" />
+      <stop offset="85%" stop-color="#E9D5FF" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="armorDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#261C47" />
+      <stop offset="50%" stop-color="#151029" />
+      <stop offset="100%" stop-color="#0C0918" />
+    </linearGradient>
+
+    <linearGradient id="armorAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#362563" />
+      <stop offset="100%" stop-color="#1A1233" />
+    </linearGradient>
+
+    <pattern id="cyberGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#A371F7" stroke-opacity="0.06" stroke-width="1" />
     </pattern>
+
+    <clipPath id="visorClip">
+      <path d="M -52,-10 L -15,-3 L 0,-7 L 15,-3 L 52,-10 L 46,7 L 14,10 L 0,7 L -14,10 L -46,7 Z" />
+    </clipPath>
   </defs>
 
   <style>
-    .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-    .font-mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 
-    @keyframes pulseDot {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(0.82); }
+    /* 1. Cross-Banner Flight Path on Load */
+    @keyframes maskFlight {
+      0% {
+        transform: translate(85px, 200px);
+        opacity: 0.15;
+      }
+      15% {
+        opacity: 1;
+      }
+      44% {
+        transform: translate(430px, 145px);
+      }
+      76% {
+        transform: translate(730px, 184px);
+      }
+      100% {
+        transform: translate(695px, 195px);
+        opacity: 1;
+      }
     }
-    @keyframes cycleRole {
-      0% { opacity: 0; transform: translateY(7px); }
-      4% { opacity: 1; transform: translateY(0px); }
-      22% { opacity: 1; transform: translateY(0px); }
-      26% { opacity: 0; transform: translateY(-7px); }
-      100% { opacity: 0; transform: translateY(-7px); }
+
+    /* 2. Aerodynamic Banking Tilt &amp; Scale During Flight */
+    @keyframes maskBank {
+      0% {
+        transform: scale(0.72) rotate(18deg);
+      }
+      44% {
+        transform: scale(1.08) rotate(-10deg);
+      }
+      76% {
+        transform: scale(1.03) rotate(5deg);
+      }
+      100% {
+        transform: scale(1) rotate(0deg);
+      }
     }
+
+    /* 3. Speed Trail Across Banner */
+    @keyframes warpStreak {
+      0% {
+        opacity: 0;
+        transform: translateX(-140px) scaleX(0.4);
+      }
+      35% {
+        opacity: 0.9;
+        transform: translateX(90px) scaleX(1.1);
+      }
+      75% {
+        opacity: 0.45;
+        transform: translateX(310px) scaleX(0.8);
+      }
+      100% {
+        opacity: 0;
+        transform: translateX(450px) scaleX(0.2);
+      }
+    }
+
+    /* 4. Wake Reveal for Left Bio &amp; Stat Cards */
+    @keyframes wakeReveal {
+      0% {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0px);
+      }
+    }
+
+    /* 5. HUD &amp; Orbiting Nodes Power-On After Docking */
+    @keyframes hudPowerOn {
+      0% {
+        opacity: 0;
+        transform: scale(0.88);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* 6. Infinite Zero-Gravity Hover After Docking */
+    @keyframes zeroGravHover {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-6px);
+      }
+    }
+
+    /* 7. Visor Laser Scanner Sweep */
+    @keyframes visorScan {
+      0%, 100% {
+        transform: translateX(-42px);
+      }
+      50% {
+        transform: translateX(42px);
+      }
+    }
+
+    /* 8. Counter-Rotating HUD Telemetry Rings */
     @keyframes spinCW {
       from { transform: rotate(0deg); }
       to { transform: rotate(360deg); }
@@ -55,139 +153,243 @@
       from { transform: rotate(360deg); }
       to { transform: rotate(0deg); }
     }
-    @keyframes floatCore {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-8px); }
-    }
-    @keyframes floatPill1 {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-5px); }
-    }
-    @keyframes floatPill2 {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(5px); }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
     }
 
-    .status-dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.2s ease-in-out infinite; }
-    .role-1 { transform-box: fill-box; animation: cycleRole 12s infinite 0s; opacity: 0; }
-    .role-2 { transform-box: fill-box; animation: cycleRole 12s infinite 3s; opacity: 0; }
-    .role-3 { transform-box: fill-box; animation: cycleRole 12s infinite 6s; opacity: 0; }
-    .role-4 { transform-box: fill-box; animation: cycleRole 12s infinite 9s; opacity: 0; }
-    .orbit-cw { transform-box: fill-box; transform-origin: center; animation: spinCW 28s linear infinite; }
-    .orbit-ccw { transform-box: fill-box; transform-origin: center; animation: spinCCW 18s linear infinite; }
-    .cyber-core { animation: floatCore 4.2s ease-in-out infinite; }
-    .pill-a { animation: floatPill1 3.6s ease-in-out infinite; }
-    .pill-b { animation: floatPill2 4.1s ease-in-out infinite; }
+    .mask-flight {
+      animation: maskFlight 2.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .mask-bank {
+      transform-origin: 0px 0px;
+      animation: maskBank 2.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .mask-hover {
+      animation: zeroGravHover 3.8s ease-in-out 2.2s infinite;
+    }
+    .warp-trail {
+      animation: warpStreak 1.9s ease-out forwards;
+    }
+    .wake-title {
+      opacity: 0;
+      animation: wakeReveal 0.7s ease-out 0.45s forwards;
+    }
+    .wake-stats {
+      opacity: 0;
+      animation: wakeReveal 0.7s ease-out 0.75s forwards;
+    }
+    .hud-dock {
+      opacity: 0;
+      transform-origin: 0px 0px;
+      animation: hudPowerOn 0.65s cubic-bezier(0.16, 1, 0.3, 1) 1.95s forwards;
+    }
+    .ring-cw {
+      transform-origin: 0px 0px;
+      animation: spinCW 26s linear infinite;
+    }
+    .ring-ccw {
+      transform-origin: 0px 0px;
+      animation: spinCCW 18s linear infinite;
+    }
+    .visor-beam {
+      animation: visorScan 2.6s ease-in-out infinite;
+    }
+    .dot-pulse {
+      animation: pulseDot 2s ease-in-out infinite;
+    }
   </style>
 
   
-  <rect x="1" y="1" width="898" height="368" rx="18" fill="url(#bgGradLight)" stroke="#DFD2FA" stroke-width="1.5" />
-  <rect x="1" y="1" width="898" height="368" rx="18" fill="url(#gridLight)" />
-  <circle cx="725" cy="185" r="175" fill="url(#coreGlowLight)" />
+  <rect x="1" y="1" width="898" height="364" rx="18" fill="url(#heroBg)" stroke="#2E244D" stroke-width="1.3" />
+  <rect x="1" y="1" width="898" height="364" rx="18" fill="url(#cyberGrid)" />
+  <rect x="1" y="1" width="898" height="364" rx="18" fill="url(#dockGlow)" />
 
   
-  <text x="42" y="38" class="font-mono" font-size="11.5" fill="#656D76" letter-spacing="1.2">PRASANNA LAKSHAN  •  github.com/shan2003034</text>
-
-  
-  <rect x="646" y="21" width="214" height="26" rx="13" fill="#FFFFFF" stroke="#D8C8F8" stroke-width="1" />
-  <circle cx="662" cy="34" r="4.5" fill="#16A34A" class="status-dot" />
-  <text x="674" y="38" class="font-sans" font-size="11.5" font-weight="600" fill="#1F2328">Open for internships &amp; projects</text>
-
-  
-  <text x="42" y="96" class="font-sans" font-size="42" font-weight="800" fill="#1F2328" letter-spacing="-0.8">
-    Hi, I'm <tspan fill="url(#purpleAccentLight)">Prasanna</tspan>
-  </text>
-
-  
-  <text x="42" y="132" class="font-sans" font-size="15.5" font-weight="500" fill="#57606A">I design &amp; build</text>
-  <text x="163" y="132" class="font-sans role-1" font-size="15.5" font-weight="700" fill="#7C3AED">Enterprise Java &amp; Spring Boot Backends</text>
-  <text x="163" y="132" class="font-sans role-2" font-size="15.5" font-weight="700" fill="#2563EB">Full-Stack Web &amp; Mobile Applications</text>
-  <text x="163" y="132" class="font-sans role-3" font-size="15.5" font-weight="700" fill="#6D28D9">AI-Assisted &amp; Connected IoT Systems</text>
-  <text x="163" y="132" class="font-sans role-4" font-size="15.5" font-weight="700" fill="#0284C7">Scalable Cloud &amp; CI/CD Architectures</text>
-
-  
-  <text x="42" y="168" class="font-sans" font-size="13" fill="#424A53">Final-Year Software Engineering Undergraduate at JIAT &amp; Birmingham City University.</text>
-  <text x="42" y="189" class="font-sans" font-size="13" fill="#424A53">Architecting production-ready web platforms, AI workflows &amp; embedded IoT solutions.</text>
-
-  
-  <g transform="translate(42, 226)">
-    
-    <rect x="0" y="0" width="122" height="92" rx="12" fill="#FFFFFF" stroke="#E2D6FA" stroke-width="1" />
-    <text x="16" y="42" class="font-sans" font-size="25" font-weight="800" fill="#7C3AED">4+</text>
-    <text x="16" y="68" class="font-mono" font-size="10" font-weight="600" fill="#656D76" letter-spacing="0.8">YEARS CODING</text>
+  <g transform="translate(28, 15)">
+    <rect x="0" y="2" width="16" height="16" rx="4" fill="#251A42" stroke="#7C3AED" stroke-width="1" />
+    <polygon points="8,4 12,10 8,16 4,10" fill="#C084FC" />
+    <text x="24" y="14" class="mono" font-size="11" font-weight="700" fill="#E6EDF3" letter-spacing="0.6">PRASANNA LAKSHAN</text>
+    <text x="166" y="14" class="mono" font-size="11" fill="#8B949E">• github.com/shan2003034</text>
 
     
-    <rect x="134" y="0" width="122" height="92" rx="12" fill="#FFFFFF" stroke="#E2D6FA" stroke-width="1" />
-    <text x="150" y="42" class="font-sans" font-size="25" font-weight="800" fill="#1F2328">25+</text>
-    <text x="150" y="68" class="font-mono" font-size="10" font-weight="600" fill="#656D76" letter-spacing="0.8">REPOSITORIES</text>
+    <g transform="translate(620, -2)">
+      <rect x="0" y="0" width="224" height="24" rx="12" fill="#0D261B" stroke="#238636" stroke-width="1" />
+      <circle cx="15" cy="12" r="4" fill="#3FB950" class="dot-pulse" />
+      <text x="26" y="15.5" class="mono" font-size="10" font-weight="600" fill="#3FB950">Open for internships &amp; projects</text>
+    </g>
+  </g>
+  <line x1="1" y1="46" x2="899" y2="46" stroke="#221B3A" stroke-width="1" />
 
-    
-    <rect x="268" y="0" width="122" height="92" rx="12" fill="#FFFFFF" stroke="#E2D6FA" stroke-width="1" />
-    <text x="284" y="42" class="font-sans" font-size="25" font-weight="800" fill="#2563EB">10+</text>
-    <text x="284" y="68" class="font-mono" font-size="10" font-weight="600" fill="#656D76" letter-spacing="0.8">FULL-STACK APPS</text>
-
-    
-    <rect x="402" y="0" width="122" height="92" rx="12" fill="#FFFFFF" stroke="#E2D6FA" stroke-width="1" />
-    <text x="418" y="42" class="font-sans" font-size="24" font-weight="800" fill="#6D28D9">B.Eng</text>
-    <text x="418" y="68" class="font-mono" font-size="10" font-weight="600" fill="#656D76" letter-spacing="0.8">SE HONOURS</text>
+  
+  <g class="warp-trail">
+    <rect x="80" y="182" width="340" height="3" rx="1.5" fill="url(#warpTrailGrad)" />
+    <rect x="120" y="196" width="290" height="2" rx="1" fill="url(#warpTrailGrad)" />
+    <rect x="60" y="210" width="310" height="2.5" rx="1.2" fill="url(#warpTrailGrad)" />
   </g>
 
   
-  <g transform="translate(725, 192)">
-    
-    <g class="orbit-cw">
-      <circle cx="0" cy="0" r="108" fill="none" stroke="#7C3AED" stroke-opacity="0.28" stroke-width="1.3" stroke-dasharray="10 8 2 8" />
-      <circle cx="0" cy="-108" r="4" fill="#7C3AED" />
-      <circle cx="0" cy="108" r="3.5" fill="#2563EB" />
+  <g transform="translate(34, 92)">
+    <g class="wake-title">
+      <text x="0" y="0" class="sans" font-size="38" font-weight="800" fill="#F0F6FC" letter-spacing="-0.8">Hi, I'm <tspan fill="#A371F7">Prasanna</tspan></text>
+      <text x="0" y="30" class="sans" font-size="13.5" fill="#9CA3AF">I craft &amp; build: <tspan fill="#E6EDF3" font-weight="600">Enterprise Java &amp; Spring Boot</tspan> • <tspan fill="#E6EDF3" font-weight="600">Web &amp; Mobile Apps</tspan></text>
+      <text x="0" y="50" class="sans" font-size="13.5" fill="#9CA3AF">• <tspan fill="#C084FC" font-weight="600">AI-Assisted &amp; IoT Systems</tspan></text>
     </g>
 
     
-    <g class="orbit-ccw">
-      <circle cx="0" cy="0" r="78" fill="none" stroke="#2563EB" stroke-opacity="0.30" stroke-width="1.1" stroke-dasharray="18 10" />
-      <circle cx="78" cy="0" r="3.5" fill="#7C3AED" />
-      <circle cx="-78" cy="0" r="3" fill="#16A34A" />
-    </g>
+    <g transform="translate(0, 74)">
+      <g class="wake-stats">
+        
+        <g transform="translate(0, 0)">
+          <rect width="112" height="96" rx="12" fill="#161329" stroke="#2E244D" stroke-width="1.1" />
+          <path d="M51,28 L61,14 L64,17 L54,31 Z M48,25 L57,34" stroke="#C084FC" stroke-width="2" stroke-linecap="round" />
+          <text x="56" y="59" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#F0F6FC">LVL 4+</text>
+          <text x="56" y="77" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#8B949E" letter-spacing="0.8">CODING</text>
+        </g>
 
-    
-    <g class="cyber-core">
-      
-      <ellipse cx="0" cy="54" rx="36" ry="10" fill="#7C3AED" fill-opacity="0.14" />
-      
-      <polygon points="0,-42 42,-20 0,2 -42,-20" fill="url(#cubeTopLight)" stroke="#F3E8FF" stroke-width="1" />
-      
-      <polygon points="-42,-20 0,2 0,46 -42,24" fill="url(#cubeLeftLight)" stroke="#A855F7" stroke-width="1" />
-      
-      <polygon points="42,-20 0,2 0,46 42,24" fill="url(#cubeRightLight)" stroke="#93C5FD" stroke-width="1" />
-      
-      <line x1="0" y1="-26" x2="0" y2="-10" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.9" />
-      <circle cx="0" cy="-20" r="5" fill="#FFFFFF" />
-      <polyline points="-26,-4 -14,2 -14,22" fill="none" stroke="#E9D5FF" stroke-width="1.3" />
-      <polyline points="26,-4 14,2 14,22" fill="none" stroke="#DBEAFE" stroke-width="1.3" />
-    </g>
+        
+        <g transform="translate(124, 0)">
+          <rect width="112" height="96" rx="12" fill="#161329" stroke="#2E244D" stroke-width="1.1" />
+          <circle cx="50" cy="18" r="2.5" fill="#58A6FF" />
+          <circle cx="62" cy="18" r="2.5" fill="#C084FC" />
+          <circle cx="56" cy="29" r="2.5" fill="#3FB950" />
+          <path d="M50,20 L56,27 L62,20" fill="none" stroke="#58A6FF" stroke-width="1.5" />
+          <text x="56" y="59" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#F0F6FC">25+</text>
+          <text x="56" y="77" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#8B949E" letter-spacing="0.8">REPOSITORIES</text>
+        </g>
 
-    
-    <g class="pill-a" transform="translate(-128, -96)">
-      <rect x="0" y="0" width="96" height="28" rx="9" fill="#FFFFFF" stroke="#D8C8F8" stroke-width="1" />
-      <circle cx="14" cy="14" r="4" fill="#7C3AED" />
-      <text x="25" y="18" class="font-mono" font-size="10.5" font-weight="600" fill="#1F2328">Spring Boot</text>
-    </g>
+        
+        <g transform="translate(248, 0)">
+          <rect width="112" height="96" rx="12" fill="#161329" stroke="#2E244D" stroke-width="1.1" />
+          <rect x="48" y="15" width="6.5" height="6.5" rx="1.5" fill="#A371F7" />
+          <rect x="57.5" y="15" width="6.5" height="6.5" rx="1.5" fill="#58A6FF" />
+          <rect x="48" y="24.5" width="6.5" height="6.5" rx="1.5" fill="#3FB950" />
+          <rect x="57.5" y="24.5" width="6.5" height="6.5" rx="1.5" fill="#F472B6" />
+          <text x="56" y="59" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#F0F6FC">10+</text>
+          <text x="56" y="77" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#8B949E" letter-spacing="0.8">CRAFTED APPS</text>
+        </g>
 
-    <g class="pill-b" transform="translate(38, -86)">
-      <rect x="0" y="0" width="84" height="28" rx="9" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1" />
-      <circle cx="14" cy="14" r="4" fill="#2563EB" />
-      <text x="25" y="18" class="font-mono" font-size="10.5" font-weight="600" fill="#1F2328">React</text>
-    </g>
+        
+        <g transform="translate(372, 0)">
+          <rect width="112" height="96" rx="12" fill="#161329" stroke="#2E244D" stroke-width="1.1" />
+          <rect x="48" y="14" width="16" height="17" rx="2.5" fill="none" stroke="#C084FC" stroke-width="1.6" />
+          <line x1="52" y1="19" x2="60" y2="19" stroke="#E9D5FF" stroke-width="1.5" />
+          <line x1="52" y1="24" x2="58" y2="24" stroke="#38BDF8" stroke-width="1.5" />
+          <text x="56" y="59" text-anchor="middle" class="sans" font-size="15" font-weight="800" fill="#F0F6FC">B.ENG</text>
+          <text x="56" y="77" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#C084FC" letter-spacing="0.8">(HONS) SE</text>
+        </g>
 
-    <g class="pill-b" transform="translate(-124, 72)">
-      <rect x="0" y="0" width="84" height="28" rx="9" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1" />
-      <circle cx="14" cy="14" r="4" fill="#0284C7" />
-      <text x="25" y="18" class="font-mono" font-size="10.5" font-weight="600" fill="#1F2328">Flutter</text>
+        
+        <text x="2" y="142" class="mono" font-size="10.5" fill="#6E7681">&gt; protocol: <tspan fill="#A371F7">"Where Logic Meets Allure"</tspan> • base: <tspan fill="#8B949E">Colombo, Sri Lanka</tspan></text>
+      </g>
     </g>
+  </g>
 
-    <g class="pill-a" transform="translate(36, 68)">
-      <rect x="0" y="0" width="88" height="28" rx="9" fill="#FFFFFF" stroke="#D8C8F8" stroke-width="1" />
-      <circle cx="14" cy="14" r="4" fill="#16A34A" />
-      <text x="25" y="18" class="font-mono" font-size="10.5" font-weight="600" fill="#1F2328">AI &amp; IoT</text>
+  
+  <g transform="translate(695, 195)">
+    <g class="hud-dock">
+      
+      <circle cx="0" cy="0" r="118" fill="none" stroke="#6D28D9" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="14 8 3 8" class="ring-cw" />
+      
+      <circle cx="0" cy="0" r="92" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="28 12" class="ring-ccw" />
+
+      
+      <path d="M-112,-92 L-112,-106 L-98,-106" fill="none" stroke="#A371F7" stroke-width="1.6" />
+      <path d="M112,-92 L112,-106 L98,-106" fill="none" stroke="#A371F7" stroke-width="1.6" />
+      <path d="M-112,92 L-112,106 L-98,106" fill="none" stroke="#A371F7" stroke-width="1.6" />
+      <path d="M112,92 L112,106 L98,106" fill="none" stroke="#A371F7" stroke-width="1.6" />
+
+      
+      <g transform="translate(-112, -68)">
+        <rect x="-20" y="-18" width="40" height="36" rx="9" fill="#1C1426" stroke="#F89820" stroke-width="1.2" />
+        <text x="0" y="4" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#F89820">JAVA</text>
+      </g>
+
+      
+      <g transform="translate(112, -68)">
+        <rect x="-20" y="-18" width="40" height="36" rx="9" fill="#122118" stroke="#6DB33F" stroke-width="1.2" />
+        <text x="0" y="4" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#6DB33F">SPRG</text>
+      </g>
+
+      
+      <g transform="translate(-132, 4)">
+        <rect x="-20" y="-18" width="40" height="36" rx="9" fill="#102030" stroke="#61DAFB" stroke-width="1.2" />
+        <text x="0" y="4" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#61DAFB">RCT</text>
+      </g>
+
+      
+      <g transform="translate(132, 4)">
+        <rect x="-20" y="-18" width="40" height="36" rx="9" fill="#0F1F33" stroke="#38BDF8" stroke-width="1.2" />
+        <text x="0" y="4" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#38BDF8">FLTR</text>
+      </g>
+
+      
+      <g transform="translate(-104, 78)">
+        <rect x="-20" y="-18" width="40" height="36" rx="9" fill="#1D1336" stroke="#C084FC" stroke-width="1.2" />
+        <text x="0" y="4" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#C084FC">AI</text>
+      </g>
+
+      
+      <g transform="translate(104, 78)">
+        <rect x="-20" y="-18" width="40" height="36" rx="9" fill="#261225" stroke="#F472B6" stroke-width="1.2" />
+        <text x="0" y="4" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#F472B6">IoT</text>
+      </g>
+    </g>
+  </g>
+
+  
+  <g class="mask-flight">
+    <g class="mask-bank">
+      <g class="mask-hover">
+        
+        <polygon points="-22,-32 -56,-98 -6,-48" fill="url(#armorDark)" stroke="#A371F7" stroke-width="1.4" stroke-linejoin="round" />
+        <polygon points="-23,-40 -46,-84 -13,-49" fill="#7C3AED" fill-opacity="0.7" />
+        <line x1="-26" y1="-46" x2="-39" y2="-72" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" />
+
+        
+        <polygon points="22,-32 56,-98 6,-48" fill="url(#armorDark)" stroke="#A371F7" stroke-width="1.4" stroke-linejoin="round" />
+        <polygon points="23,-40 46,-84 13,-49" fill="#7C3AED" fill-opacity="0.7" />
+        <line x1="26" y1="-46" x2="39" y2="-72" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" />
+
+        
+        <polygon points="-58,-4 -84,-12 -66,4" fill="#9333EA" stroke="#C084FC" stroke-width="0.9" />
+        <polygon points="-56,8 -80,6 -62,18" fill="#6D28D9" stroke="#38BDF8" stroke-width="0.9" />
+        <polygon points="58,-4 84,-12 66,4" fill="#9333EA" stroke="#C084FC" stroke-width="0.9" />
+        <polygon points="56,8 80,6 62,18" fill="#6D28D9" stroke="#38BDF8" stroke-width="0.9" />
+
+        
+        <polygon points="0,-54 34,-42 62,-16 54,18 32,32 0,24 -32,32 -54,18 -62,-16 -34,-42" fill="url(#armorDark)" stroke="#A371F7" stroke-width="1.5" stroke-linejoin="round" />
+
+        
+        <polygon points="0,-50 22,-38 14,-16 0,-11 -14,-16 -22,-38" fill="url(#armorAccent)" stroke="#7C3AED" stroke-width="1.1" />
+        <polygon points="0,-39 8,-28 0,-18 -8,-28" fill="#C084FC" />
+        <polygon points="0,-34 4,-28 0,-22 -4,-28" fill="#38BDF8" />
+
+        
+        <path d="M-36,-26 L-22,-22 M-40,-19 L-26,-16" stroke="#C084FC" stroke-width="1.6" stroke-linecap="round" />
+        <path d="M36,-26 L22,-22 M40,-19 L26,-16" stroke="#C084FC" stroke-width="1.6" stroke-linecap="round" />
+
+        
+        <path d="M -52,-10 L -15,-3 L 0,-7 L 15,-3 L 52,-10 L 46,7 L 14,10 L 0,7 L -14,10 L -46,7 Z" fill="#070510" stroke="#C084FC" stroke-width="1.5" stroke-linejoin="round" />
+
+        
+        <g clip-path="url(#visorClip)">
+          <polygon points="-44,-5 -17,0 -21,5 -42,3" fill="#A855F7" />
+          <polygon points="-38,-3 -21,0 -23,3 -37,2" fill="#F3E8FF" />
+          <polygon points="44,-5 17,0 21,5 42,3" fill="#A855F7" />
+          <polygon points="38,-3 21,0 23,3 37,2" fill="#F3E8FF" />
+          <rect x="-6" y="-12" width="12" height="26" fill="#38BDF8" fill-opacity="0.75" class="visor-beam" />
+        </g>
+
+        
+        <polygon points="-36,15 -14,10 0,14 14,10 36,15 24,52 0,66 -24,52" fill="url(#armorAccent)" stroke="#A371F7" stroke-width="1.4" stroke-linejoin="round" />
+        <polygon points="0,20 12,28 8,52 0,58 -8,52 -12,28" fill="#110C22" stroke="#7C3AED" stroke-width="1" />
+        <line x1="-18" y1="26" x2="-14" y2="42" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" />
+        <line x1="18" y1="26" x2="14" y2="42" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" />
+        <line x1="-4" y1="32" x2="-4" y2="48" stroke="#C084FC" stroke-width="1.6" stroke-linecap="round" />
+        <line x1="4" y1="32" x2="4" y2="48" stroke="#C084FC" stroke-width="1.6" stroke-linecap="round" />
+      </g>
     </g>
   </g>
 </svg>
