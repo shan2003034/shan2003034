@@ -63,40 +63,14 @@
 
 <br/>
 
-<!-- 04. #01 / PRODUCTS -->
+<!-- 04. #01 / PRODUCTS (Borderless 3-Column Row) -->
 <p><code>#01 / PRODUCTS</code> &nbsp; <b>Things I've built &amp; shipped</b></p>
 
-<table>
-  <tr>
-    <td width="33.33%" align="center">
-      <a href="https://github.com/shan2003034?tab=repositories" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/leafy-lane-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/leafy-lane-light.svg">
-          <img alt="Leafy Lane" src="./assets/projects/leafy-lane-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="33.33%" align="center">
-      <a href="https://github.com/shan2003034?tab=repositories" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/smart-city-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/smart-city-light.svg">
-          <img alt="Smart City 360" src="./assets/projects/smart-city-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="33.33%" align="center">
-      <a href="https://github.com/shan2003034?tab=repositories" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/trust-way-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/trust-way-light.svg">
-          <img alt="Trust Way ERP" src="./assets/projects/trust-way-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/shan2003034?tab=repositories" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/leafy-lane-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/leafy-lane-light.svg"><img alt="Leafy Lane" src="./assets/projects/leafy-lane-dark.svg" width="32%"></picture></a>
+  <a href="https://github.com/shan2003034?tab=repositories" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/smart-city-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/smart-city-light.svg"><img alt="Smart City 360" src="./assets/projects/smart-city-dark.svg" width="32%"></picture></a>
+  <a href="https://github.com/shan2003034?tab=repositories" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/trust-way-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/trust-way-light.svg"><img alt="Trust Way ERP" src="./assets/projects/trust-way-dark.svg" width="32%"></picture></a>
+</p>
 
 <br/>
 
@@ -113,40 +87,14 @@
 
 <br/>
 
-<!-- 06. #03 / SELECTED WORK -->
+<!-- 06. #03 / SELECTED WORK (Borderless 3-Column Row) -->
 <p><code>#03 / SELECTED WORK</code> &nbsp; <b>Platforms &amp; engineering builds</b></p>
 
-<table>
-  <tr>
-    <td width="33.33%" align="center">
-      <a href="https://github.com/shan2003034?tab=repositories" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/credit-guard-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/credit-guard-light.svg">
-          <img alt="Credit-Guard" src="./assets/projects/credit-guard-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="33.33%" align="center">
-      <a href="https://github.com/shan2003034?tab=repositories" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/mediclinic-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/mediclinic-light.svg">
-          <img alt="MediClinic System" src="./assets/projects/mediclinic-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="33.33%" align="center">
-      <a href="https://github.com/shan2003034?tab=repositories" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/iot-hub-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/iot-hub-light.svg">
-          <img alt="IoT Smart Hub" src="./assets/projects/iot-hub-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/shan2003034?tab=repositories" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/credit-guard-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/credit-guard-light.svg"><img alt="Credit-Guard" src="./assets/projects/credit-guard-dark.svg" width="32%"></picture></a>
+  <a href="https://github.com/shan2003034?tab=repositories" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/mediclinic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/mediclinic-light.svg"><img alt="MediClinic System" src="./assets/projects/mediclinic-dark.svg" width="32%"></picture></a>
+  <a href="https://github.com/shan2003034?tab=repositories" target="_blank"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/iot-hub-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/iot-hub-light.svg"><img alt="IoT Smart Hub" src="./assets/projects/iot-hub-dark.svg" width="32%"></picture></a>
+</p>
 
 <br/>
 
