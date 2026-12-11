@@ -1,1 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 84" width="100%" height="100%">
+  <defs>
+    <clipPath id="marqueeClipDark">
+      <rect x="2" y="2" width="896" height="80" rx="14" />
+    </clipPath>
+    <linearGradient id="fadeLeftDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#121020" stop-opacity="1" />
+      <stop offset="100%" stop-color="#121020" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="fadeRightDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#121020" stop-opacity="0" />
+      <stop offset="100%" stop-color="#121020" stop-opacity="1" />
+    </linearGradient>
+  </defs>
 
+  <style>
+    .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-1800px); }
+    }
+    .marquee-track {
+      animation: marqueeScroll 28s linear infinite;
+    }
+  </style>
+
+  
+  <rect x="1" y="1" width="898" height="82" rx="15" fill="#121020" stroke="#2E244D" stroke-width="1.2" />
+
+  <g clip-path="url(#marqueeClipDark)">
+    <g class="marquee-track">
+      
+      <g transform="translate(14, 17)">
+        
+        <g transform="translate(0, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#2B1D14" stroke="#F89820" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#F89820">JV</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Java 17</text>
+        </g>
+        
+        <g transform="translate(150, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#162819" stroke="#6DB33F" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#6DB33F">SB</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Spring</text>
+        </g>
+        
+        <g transform="translate(300, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#132636" stroke="#61DAFB" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#61DAFB">RE</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">React</text>
+        </g>
+        
+        <g transform="translate(450, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#122538" stroke="#38BDF8" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#38BDF8">FL</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Flutter</text>
+        </g>
+        
+        <g transform="translate(600, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#122238" stroke="#3B82F6" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#60A5FA">DT</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Dart</text>
+        </g>
+        
+        <g transform="translate(750, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#2E1618" stroke="#FF2D20" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#FB7185">LV</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Laravel</text>
+        </g>
+        
+        <g transform="translate(900, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#162336" stroke="#3776AB" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#FACC15">PY</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Python</text>
+        </g>
+        
+        <g transform="translate(1050, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#142433" stroke="#4479A1" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#58A6FF">DB</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">MySQL</text>
+        </g>
+        
+        <g transform="translate(1200, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#2B2212" stroke="#FFCA28" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#FFCA28">FB</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Firebase</text>
+        </g>
+        
+        <g transform="translate(1350, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#112733" stroke="#06B6D4" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#22D3EE">TW</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Tailwind</text>
+        </g>
+        
+        <g transform="translate(1500, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#132338" stroke="#2496ED" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#38BDF8">DK</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Docker</text>
+        </g>
+        
+        <g transform="translate(1650, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#11282B" stroke="#00979D" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#2DD4BF">IO</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Arduino</text>
+        </g>
+      </g>
+
+      
+      <g transform="translate(1814, 17)">
+        <g transform="translate(0, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#2B1D14" stroke="#F89820" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#F89820">JV</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Java 17</text>
+        </g>
+        <g transform="translate(150, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#162819" stroke="#6DB33F" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#6DB33F">SB</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Spring</text>
+        </g>
+        <g transform="translate(300, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#132636" stroke="#61DAFB" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#61DAFB">RE</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">React</text>
+        </g>
+        <g transform="translate(450, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#122538" stroke="#38BDF8" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#38BDF8">FL</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Flutter</text>
+        </g>
+        <g transform="translate(600, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#122238" stroke="#3B82F6" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#60A5FA">DT</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Dart</text>
+        </g>
+        <g transform="translate(750, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#2E1618" stroke="#FF2D20" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#FB7185">LV</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Laravel</text>
+        </g>
+        <g transform="translate(900, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#162336" stroke="#3776AB" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#FACC15">PY</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Python</text>
+        </g>
+        <g transform="translate(1050, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#142433" stroke="#4479A1" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#58A6FF">DB</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">MySQL</text>
+        </g>
+        <g transform="translate(1200, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#2B2212" stroke="#FFCA28" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#FFCA28">FB</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Firebase</text>
+        </g>
+        <g transform="translate(1350, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#112733" stroke="#06B6D4" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#22D3EE">TW</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Tailwind</text>
+        </g>
+        <g transform="translate(1500, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#132338" stroke="#2496ED" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#38BDF8">DK</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Docker</text>
+        </g>
+        <g transform="translate(1650, 0)">
+          <rect width="136" height="50" rx="11" fill="#18152C" stroke="#2E244D" stroke-width="1" />
+          <rect x="11" y="11" width="28" height="28" rx="7" fill="#11282B" stroke="#00979D" stroke-width="1" />
+          <text x="25" y="29" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="800" fill="#2DD4BF">IO</text>
+          <text x="48" y="30" class="font-sans" font-size="12.5" font-weight="600" fill="#E6EDF3">Arduino</text>
+        </g>
+      </g>
+    </g>
+
+    
+    <rect x="2" y="2" width="44" height="80" fill="url(#fadeLeftDark)" />
+    <rect x="854" y="2" width="44" height="80" fill="url(#fadeRightDark)" />
+  </g>
+</svg>
