@@ -1,124 +1,186 @@
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=A371F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Prasanna+Lakshan;Full+Stack+Software+Engineer;IoT+%26+Android+Enthusiast;Welcome+to+my+Profile!" alt="Typing SVG" />
-  </a>
-</h1>
-
-<h3 align="center">A passionate Final-Year Software Engineering Candidate from Sri Lanka 🇱🇰</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/shan2003034?style=social" alt="GitHub followers" />
-  &nbsp;
-  <img src="https://img.shields.io/github/stars/shan2003034?style=social" alt="GitHub stars" />
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=shan2003034&label=Profile%20views&color=a371f7&style=flat" alt="Profile Views" />
-</p>
-
----
-
-<p align="center">
-  <i>"First, solve the problem. Then, write the code." - John Johnson</i>
-</p>
-
----
-
-### 👨‍💻 About Me
-
-- 🎓 I am currently studying Software Engineering at the **Java Institute for Advanced Technology** and reading for my top-up degree from **Birmingham City University**.
-- 🔭 I’m currently working on **Leafy Lane** (Organic food e-commerce) & **Smart City 360**.
-- 🌱 I’m currently learning **Spring Boot**, **Flutter**, and **CI/CD DevOps Pipelines**.
-- 💬 Ask me about **Java, Full Stack Development, and IoT**.
-- 📫 How to reach me: **shangajanayake7@gmail.com**
-
----
-
-### ⚡ My Tech Arsenal
-
-<p align="left">
-  <strong>Frontend & Mobile:</strong><br><br>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,flutter,dart" alt="Frontend and Mobile" />
-  </a>
-</p>
-
-<p align="left">
-  <strong>Backend & Databases:</strong><br><br>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,python,php,mysql,firebase" alt="Backend" />
-  </a>
-</p>
-
-<p align="left">
-  <strong>AI Tools (AI-Assisted Development):</strong><br><br>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" alt="ChatGPT" width="42" height="42" />&nbsp;&nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Google_Gemini_logo.svg" alt="Gemini" width="42" height="42" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/claude/D97757" alt="Claude" width="42" height="42" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/cursor/ffffff" alt="Cursor" width="42" height="42" />&nbsp;&nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google Antigravity" width="42" height="42" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/githubcopilot/ffffff" alt="GitHub Copilot" width="42" height="42" />
-</p>
-
-<p align="left">
-  <strong>DevOps, Tools & Others:</strong><br><br>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,githubactions,maven,arduino,androidstudio,idea,vscode,postman" alt="Tools" />
-  </a>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netbeans/netbeans-original.svg" alt="NetBeans" width="48" height="48" />
-</p>
-
----
-
-### 📊 GitHub Activity & Stats
-
-<p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=shan2003034&hide_border=true&background=0d1117&ring=a371f7&fire=58a6ff&currStreakNum=ffffff&sideNums=58a6ff&currStreakLabel=a371f7&sideLabels=58a6ff&dates=8b949e&stroke=1f3a60" alt="GitHub Streak" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=shan2003034&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a371f7&icon_color=58a6ff&text_color=ffffff&ring_color=a371f7" alt="GitHub Stats" width="49%" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=shan2003034&layout=compact&hide_border=true&bg_color=0d1117&title_color=a371f7&text_color=ffffff" alt="Top Languages" width="49%" />
-</p>
-
-<h3 align="center">🧊 My 3D Contribution Graph</h3>
-<p align="center">
-  <img src="./profile-3d-contrib/profile-custom.svg" alt="3D Contribution Graph" />
-</p>
-
----
-
-<h3 align="center">🐍 Contribution Snake</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/shan2003034/shan2003034/output/github-snake-cyberpunk.svg" alt="Cyberpunk Contribution Snake" />
-</p>
-
-<h3 align="center">🤝 Connect with me</h3>
-
-<p align="center">
-  <a href="https://prasanna-lakshan.vercel.app/" target="_blank">
-    <img src="https://img.icons8.com/fluency/48/domain.png" alt="Portfolio" width="48" height="48" />
-  </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/prasanna-lakshan-aa33b4350" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="48" height="48" />
-  </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.facebook.com/lakshan.gajanayake" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-original.svg" alt="Facebook" width="48" height="48" />
-  </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:shangajanayake7@gmail.com" target="_blank">
-    <img src="https://cdn.iconscout.com/icon/free/png-256/free-gmail-2981844-2476484.png" alt="Email" width="48" height="48" />
-  </a>
-</p>
-
----
-
+<!-- 01. HERO BANNER (Dual-Theme Adaptive) -->
 <div align="center">
-  <h3>Thank you for visiting my space!</h3>
-  <p>
-    If you found my Full Stack or IoT projects helpful, I'd truly appreciate a 🌟 on my repositories.<br>
-    Always excited to connect, collaborate, and build something amazing!
-  </p>
-  <p><b>Keep Building & Happy Coding! 🚀</b></p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/hero-light.svg">
+    <img alt="Prasanna Lakshan — Software Engineer" src="./assets/dark/hero-dark.svg" width="100%">
+  </picture>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,50:A371F7,100:1F3A60&height=120&section=footer" width="100%" alt="Footer Wave" />
+<br/>
+
+<!-- 02. CLICKABLE SOCIAL LINKS BAR (Dual-Theme Adaptive) -->
+<p align="center">
+  <a href="https://prasanna-lakshan.vercel.app/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-161426?style=for-the-badge&logo=vercel&logoColor=A371F7">
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Portfolio-FAF7FF?style=for-the-badge&logo=vercel&logoColor=7C3AED">
+      <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-161426?style=for-the-badge&logo=vercel&logoColor=A371F7">
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/prasanna-lakshan-aa33b4350" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-161426?style=for-the-badge&logo=linkedin&logoColor=58A6FF">
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LinkedIn-FAF7FF?style=for-the-badge&logo=linkedin&logoColor=2563EB">
+      <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161426?style=for-the-badge&logo=linkedin&logoColor=58A6FF">
+    </picture>
+  </a>
+  &nbsp;
+  <a href="mailto:shangajanayake7@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-161426?style=for-the-badge&logo=gmail&logoColor=C084FC">
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Email-FAF7FF?style=for-the-badge&logo=gmail&logoColor=7C3AED">
+      <img alt="Email" src="https://img.shields.io/badge/Email-161426?style=for-the-badge&logo=gmail&logoColor=C084FC">
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/shan2003034" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-161426?style=for-the-badge&logo=github&logoColor=F0F6FC">
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/GitHub-FAF7FF?style=for-the-badge&logo=github&logoColor=1F2328">
+      <img alt="GitHub" src="https://img.shields.io/badge/GitHub-161426?style=for-the-badge&logo=github&logoColor=F0F6FC">
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://www.facebook.com/lakshan.gajanayake" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Facebook-161426?style=for-the-badge&logo=facebook&logoColor=58A6FF">
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Facebook-FAF7FF?style=for-the-badge&logo=facebook&logoColor=2563EB">
+      <img alt="Facebook" src="https://img.shields.io/badge/Facebook-161426?style=for-the-badge&logo=facebook&logoColor=58A6FF">
+    </picture>
+  </a>
+</p>
+
+<!-- 03. NOW STATUS BAR -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/now-bar-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/now-bar-light.svg">
+    <img alt="Current Focus" src="./assets/dark/now-bar-dark.svg" width="100%">
+  </picture>
+</div>
+
+<br/>
+
+<!-- 04. #01 / PRODUCTS -->
+<p><code>#01 / PRODUCTS</code> &nbsp; <b>Things I've built &amp; shipped</b></p>
+
+<table>
+  <tr>
+    <td width="33.33%" align="center">
+      <a href="https://github.com/shan2003034?tab=repositories" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/leafy-lane-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/leafy-lane-light.svg">
+          <img alt="Leafy Lane" src="./assets/projects/leafy-lane-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="33.33%" align="center">
+      <a href="https://github.com/shan2003034?tab=repositories" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/smart-city-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/smart-city-light.svg">
+          <img alt="Smart City 360" src="./assets/projects/smart-city-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="33.33%" align="center">
+      <a href="https://github.com/shan2003034?tab=repositories" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/trust-way-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/trust-way-light.svg">
+          <img alt="Trust Way ERP" src="./assets/projects/trust-way-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- 05. #02 / SERVICES -->
+<p><code>#02 / SERVICES</code> &nbsp; <b>How I can help</b></p>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/services-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/services-light.svg">
+    <img alt="Engineering Services" src="./assets/dark/services-dark.svg" width="100%">
+  </picture>
+</div>
+
+<br/>
+
+<!-- 06. #03 / SELECTED WORK -->
+<p><code>#03 / SELECTED WORK</code> &nbsp; <b>Platforms &amp; engineering builds</b></p>
+
+<table>
+  <tr>
+    <td width="33.33%" align="center">
+      <a href="https://github.com/shan2003034?tab=repositories" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/credit-guard-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/credit-guard-light.svg">
+          <img alt="Credit-Guard" src="./assets/projects/credit-guard-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="33.33%" align="center">
+      <a href="https://github.com/shan2003034?tab=repositories" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/mediclinic-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/mediclinic-light.svg">
+          <img alt="MediClinic System" src="./assets/projects/mediclinic-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="33.33%" align="center">
+      <a href="https://github.com/shan2003034?tab=repositories" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/iot-hub-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/iot-hub-light.svg">
+          <img alt="IoT Smart Hub" src="./assets/projects/iot-hub-dark.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- 07. #04 / STACK -->
+<p><code>#04 / STACK</code> &nbsp; <b>Tools I ship with</b></p>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/stack-marquee-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/stack-marquee-light.svg">
+    <img alt="Tech Stack Marquee" src="./assets/dark/stack-marquee-dark.svg" width="100%">
+  </picture>
+</div>
+
+<br/>
+
+<!-- 08. #05 / BUILDING IN PUBLIC -->
+<p><code>#05 / ACTIVITY</code> &nbsp; <b>Building in public</b></p>
+
+<div align="center">
+  <a href="https://github.com/shan2003034">
+    <img src="./assets/gh-space-shooter.webp" alt="GitHub Contribution Space Shooter" width="100%" />
+  </a>
+</div>
+
+<br/>
+
+<!-- 09. FOOTER CTA BANNER -->
+<div align="center">
+  <a href="mailto:shangajanayake7@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cta-footer-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/light/cta-footer-light.svg">
+      <img alt="Let's build it together" src="./assets/dark/cta-footer-dark.svg" width="100%">
+    </picture>
+  </a>
+</div>
