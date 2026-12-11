@@ -1,9 +1,7 @@
-
-<!-- 01. HYBRID CYBER-SERAPH HERO SECTION (Dark Mode) -->
-<!-- 01. HYBRID CYBER-SERAPH HERO SECTION (Dark Mode) -->
-<p align="center">
-  <img alt="Prasanna Lakshan — Software Engineer" src="./assets/dark/hero-left-dark.svg?v=3" width="50%"><img alt="Cyber-Seraph Developer Animation" src="./assets/angel-dev.gif" width="50%">
-</p>
+<!-- 01. CYBER-DRONE HERO BANNER (Dark Mode) -->
+<div align="center">
+  <img alt="Prasanna Lakshan — Software Engineer" src="./assets/dark/hero-dark.svg?v=4" width="100%">
+</div>
 
 <br/>
 
