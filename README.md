@@ -6,26 +6,9 @@
 <br/>
 
 <!-- 02. CLICKABLE SOCIAL LINKS BAR -->
+<!-- 02. CLICKABLE SOCIAL LINKS BAR -->
 <p align="center">
-  <a href="https://prasanna-lakshan.vercel.app/" target="_blank">
-    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-161426?style=for-the-badge&logo=vercel&logoColor=A371F7">
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/prasanna-lakshan-aa33b4350" target="_blank">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161426?style=for-the-badge&logo=linkedin&logoColor=58A6FF">
-  </a>
-  &nbsp;
-  <a href="mailto:shangajanayake7@gmail.com">
-    <img alt="Email" src="https://img.shields.io/badge/Email-161426?style=for-the-badge&logo=gmail&logoColor=C084FC">
-  </a>
-  &nbsp;
-  <a href="https://github.com/shan2003034" target="_blank">
-    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-161426?style=for-the-badge&logo=github&logoColor=F0F6FC">
-  </a>
-  &nbsp;
-  <a href="https://www.facebook.com/lakshan.gajanayake" target="_blank">
-    <img alt="Facebook" src="https://img.shields.io/badge/Facebook-161426?style=for-the-badge&logo=facebook&logoColor=58A6FF">
-  </a>
+  <a href="https://prasanna-lakshan.vercel.app/" target="_blank"><img alt="Portfolio" src="./assets/dark/social-portfolio.svg" width="154"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/prasanna-lakshan-aa33b4350" target="_blank"><img alt="LinkedIn" src="./assets/dark/social-linkedin.svg" width="154"></a>&nbsp;&nbsp;<a href="mailto:shangajanayake7@gmail.com"><img alt="Email" src="./assets/dark/social-email.svg" width="154"></a>&nbsp;&nbsp;<a href="https://dev.to/lakshan2003034" target="_blank"><img alt="DEV.to" src="./assets/dark/social-dev.svg" width="154"></a>&nbsp;&nbsp;<a href="https://www.facebook.com/lakshan.gajanayake" target="_blank"><img alt="Facebook" src="./assets/dark/social-facebook.svg" width="154"></a>
 </p>
 
 <!-- 03. NOW STATUS BAR -->
