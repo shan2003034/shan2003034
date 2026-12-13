@@ -1,1 +1,116 @@
+name: GitHub Space Shooter (Obsidian Theme)
 
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      FILE_PATH: gh-space-shooter.gif
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Generate Space Shooter GIF
+        uses: czl9707/gh-space-shooter@v2
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          output-path: ${{ env.FILE_PATH }}
+          strategy: random
+          no-commit: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Recolor GIF to Obsidian & Neon Purple Theme
+        run: |
+          pip install pillow numpy
+          python3 - << 'EOF'
+          import os
+          import numpy as np
+          from PIL import Image, ImageSequence
+
+          path = os.environ["FILE_PATH"]
+          im = Image.open(path)
+
+          # Anchor Green Levels -> Theme Palette (Deep Violet -> Neon Purple -> Electric Cyan)
+          g_anchors = np.array([50.0, 109.0, 166.0, 215.0])
+          theme_anchors = np.array([
+              [45, 27, 90],     # #2D1B5A (Level 1)
+              [94, 53, 177],    # #5E35B1 (Level 2)
+              [163, 113, 247],  # #A371F7 (Level 3)
+              [56, 189, 248],   # #38BDF8 (Level 4)
+          ], dtype=np.float32)
+
+          frames = []
+          durations = []
+
+          for frame in ImageSequence.Iterator(im):
+              durations.append(frame.info.get("duration", 25))
+              rgba = np.array(frame.convert("RGBA"), dtype=np.float32)
+              r, g, b, a = rgba[:, :, 0], rgba[:, :, 1], rgba[:, :, 2], rgba[:, :, 3]
+
+              # 1. Shift dark neutral space background to Deep Obsidian (#0D0B1A)
+              bg_mask = (r < 32) & (g < 36) & (b < 42) & (np.abs(r - g) < 12)
+              r[bg_mask] = 13.0
+              g[bg_mask] = 11.0
+              b[bg_mask] = 26.0
+
+              # 2. Recolor green contribution blocks & particles to Neon Purple / Cyan
+              max_rb = np.maximum(r, b)
+              green_excess = g - max_rb
+              green_mask = green_excess > 12.0
+
+              if np.any(green_mask):
+                  g_vals = g[green_mask]
+                  blend = np.clip(green_excess[green_mask] / 35.0, 0.0, 1.0)
+
+                  new_r = np.interp(g_vals, g_anchors, theme_anchors[:, 0])
+                  new_g = np.interp(g_vals, g_anchors, theme_anchors[:, 1])
+                  new_b = np.interp(g_vals, g_anchors, theme_anchors[:, 2])
+
+                  r[green_mask] = r[green_mask] * (1.0 - blend) + new_r * blend
+                  g[green_mask] = g[green_mask] * (1.0 - blend) + new_g * blend
+                  b[green_mask] = b[green_mask] * (1.0 - blend) + new_b * blend
+
+              out = np.stack([np.clip(r, 0, 255), np.clip(g, 0, 255), np.clip(b, 0, 255), a], axis=-1).astype(np.uint8)
+              frames.append(Image.fromarray(out, "RGBA").convert("P", palette=Image.ADAPTIVE, colors=256))
+
+          frames[0].save(
+              path,
+              save_all=True,
+              append_images=frames[1:],
+              duration=durations,
+              loop=0,
+              optimize=False
+          )
+          EOF
+
+      - name: Commit and Push Themed Animation
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add "${{ env.FILE_PATH }}"
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          LAST_MSG=$(git log -1 --pretty=%B)
+          if [ "$LAST_MSG" = "Update themed space shooter animation" ]; then
+            git commit --amend -m "Update themed space shooter animation"
+            git push --force-with-lease
+          else
+            git commit -m "Update themed space shooter animation"
+            git push
+          fi
