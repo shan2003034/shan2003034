@@ -39,12 +39,21 @@
       <a href="https://github.com/shan2003034" target="_blank"><b>Frontend Repo ↗</b></a> &nbsp;•&nbsp;
       <a href="https://github.com/shan2003034" target="_blank"><b>Backend Repo ↗</b></a>
     </td>
-
-    <!-- PROJECT 02 එක හදපු ගමන් මෙතනට දාමු -->
-    <td width="33.3%" valign="top"></td>
-
-    <!-- PROJECT 03 එක හදපු ගමන් මෙතනට දාමු -->
-    <td width="33.3%" valign="top"></td>
+    <!-- PROJECT 02: LEAFY LANE -->
+    <td width="33.3%" valign="top">
+      <a href="https://github.com/shan2003034/Leafy-Lane-Android-Application" target="_blank">
+        <img src="./assets/projects/leafy-lane-dark.png" alt="Leafy Lane — Organic M-Commerce" width="100%" />
+      </a>
+      <br/><br/>
+      <b><span style="color:#10B981;">▎</span> Leafy Lane — Organic M-Commerce</b>
+      <br/>
+      <sub>End-to-end organic m-commerce ecosystem pairing a Java Android app (PayHere SDK, Shake sensor, TTS voice alerts, Firebase) with a unified Spring Boot admin portal, REST API, PDF e-invoicing, and automated email alerts.</sub>
+      <br/><br/>
+      <code>Java</code> <code>Android</code> <code>Spring Boot</code> <code>Firebase</code> <code>MySQL</code> <code>PayHere</code>
+      <br/><br/>
+      <a href="https://github.com/shan2003034/Leafy-Lane-Android-Application" target="_blank"><b>Android App ↗</b></a> &nbsp;•&nbsp;
+      <a href="https://github.com/shan2003034/leafylane-android-application-admin-web" target="_blank"><b>Admin Web ↗</b></a>
+    </td>
   </tr>
 </table>
 
