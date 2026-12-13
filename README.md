@@ -49,14 +49,12 @@
 
 <br/>
 
-<!-- 07. #04 / STACK -->
-<p><code>#04 / STACK</code> &nbsp; <b>Tools I ship with</b></p>
+<!-- 07. #04 / STACK (Tech Arsenal) -->
+<p><code>#04 / STACK</code> &nbsp; <b>My Tech Arsenal</b></p>
 
 <div align="center">
-  <img alt="Tech Stack Marquee" src="./assets/dark/stack-marquee-dark.svg" width="100%">
+  <img alt="My Tech Arsenal" src="./assets/dark/tech-arsenal-dark.svg" width="100%">
 </div>
-
-<br/>
 
 <!-- 08. #05 / BUILDING IN PUBLIC -->
 <p><code>#05 / ACTIVITY</code> &nbsp; <b>Building in public</b></p>
