@@ -29,14 +29,41 @@
 
 <br/>
 
-<!-- 05. #02 / SERVICES -->
-<p><code>#02 / SERVICES</code> &nbsp; <b>How I can help</b></p>
+<!-- 08. #05 / ACTIVITY & STATS -->
+<p><code>#05 / ACTIVITY &amp; STATS</code> &nbsp; <b>Building in public &amp; GitHub telemetry</b></p>
 
+<!-- GitHub Streak -->
 <div align="center">
-  <img alt="Engineering Services" src="./assets/dark/services-dark.svg" width="100%">
+  <a href="https://git.io/streak-stats" target="_blank">
+    <img src="https://streak-stats.demolab.com?user=shan2003034&background=0D0B1A&border=2E244D&border_radius=16&ring=A371F7&fire=38BDF8&currStreakNum=F0F6FC&sideNums=38BDF8&currStreakLabel=A371F7&sideLabels=C084FC&dates=8B949E&stroke=2E244D" alt="GitHub Streak" loading="lazy" />
+  </a>
 </div>
 
 <br/>
+
+<!-- GitHub Stats & Top Languages (Side-by-Side) -->
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=shan2003034&show_icons=true&bg_color=0D0B1A&border_color=2E244D&border_radius=16&title_color=A371F7&icon_color=38BDF8&text_color=E6EDF3&ring_color=A371F7" alt="GitHub Stats" width="49.2%" loading="lazy" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=shan2003034&layout=compact&bg_color=0D0B1A&border_color=2E244D&border_radius=16&title_color=A371F7&text_color=E6EDF3" alt="Top Languages" width="49.2%" loading="lazy" />
+</p>
+
+<br/>
+
+<!-- 3D Contribution Graph -->
+<p><code>#06 / 3D CONTRIBUTIONS</code> &nbsp; <b>Isometric commit terrain</b></p>
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-custom.svg" alt="3D Contribution Graph" width="100%" loading="lazy" />
+</div>
+
+<br/>
+
+<!-- Contribution Space Shooter -->
+<div align="center">
+  <a href="https://github.com/shan2003034">
+    <img src="./assets/gh-space-shooter.webp" alt="GitHub Contribution Space Shooter" width="100%" loading="lazy" />
+  </a>
+</div>
 
 <!-- 06. #03 / SELECTED WORK (Borderless 3-Column Row) -->
 <p><code>#03 / SELECTED WORK</code> &nbsp; <b>Platforms &amp; engineering builds</b></p>
