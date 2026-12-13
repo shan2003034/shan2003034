@@ -53,7 +53,7 @@
 <p><code>#04 / STACK</code> &nbsp; <b>My Tech Arsenal</b></p>
 
 <div align="center">
-  <img alt="My Tech Arsenal" src="./assets/dark/tech-arsenal-dark.svg" width="100%">
+  <img alt="My Tech Arsenal" src="./assets/dark/tech-arsenal-dark.svg?v=2" width="100%" loading="lazy">
 </div>
 
 <!-- 08. #05 / BUILDING IN PUBLIC -->
