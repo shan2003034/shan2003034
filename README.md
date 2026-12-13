@@ -5,7 +5,7 @@
 
 <br/>
 
-<!-- 02. CLICKABLE SOCIAL LINKS BAR -->
+
 <!-- 02. CLICKABLE SOCIAL LINKS BAR -->
 <p align="center">
   <a href="https://prasanna-lakshan.vercel.app/" target="_blank"><img alt="Portfolio" src="./assets/dark/social-portfolio.svg" width="154"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/prasanna-lakshan-aa33b4350" target="_blank"><img alt="LinkedIn" src="./assets/dark/social-linkedin.svg" width="154"></a>&nbsp;&nbsp;<a href="mailto:shangajanayake7@gmail.com"><img alt="Email" src="./assets/dark/social-email.svg" width="154"></a>&nbsp;&nbsp;<a href="https://dev.to/lakshan2003034" target="_blank"><img alt="DEV.to" src="./assets/dark/social-dev.svg" width="154"></a>&nbsp;&nbsp;<a href="https://www.facebook.com/lakshan.gajanayake" target="_blank"><img alt="Facebook" src="./assets/dark/social-facebook.svg" width="154"></a>
@@ -18,19 +18,49 @@
 
 <br/>
 
-<!-- 04. #01 / PRODUCTS (Borderless 3-Column Row) -->
-<p><code>#01 / PRODUCTS</code> &nbsp; <b>Things I've built &amp; shipped</b></p>
 
-<p align="center">
-  <a href="https://github.com/shan2003034?tab=repositories" target="_blank"><img alt="Leafy Lane" src="./assets/projects/leafy-lane-dark.svg" width="32%"></a>
-  <a href="https://github.com/shan2003034?tab=repositories" target="_blank"><img alt="Smart City 360" src="./assets/projects/smart-city-dark.svg" width="32%"></a>
-  <a href="https://github.com/shan2003034?tab=repositories" target="_blank"><img alt="Trust Way ERP" src="./assets/projects/trust-way-dark.svg" width="32%"></a>
-</p>
+<!-- 04. #01 / SELECTED WORK (Borderless 3-Column Grid) -->
+<p><code>#01 / SELECTED WORK</code> &nbsp; <b>Products, platforms &amp; engineering builds</b></p>
+
+<table>
+  <tr>
+    <!-- PROJECT 01: LOGIQ -->
+    <td width="33.3%" valign="top">
+      <a href="https://github.com/shan2003034" target="_blank">
+        <img src="./assets/projects/logiq-dark.png" alt="LogIQ — AI Observability Engine" width="100%" />
+      </a>
+      <br/><br/>
+      <b><span style="color:#A371F7;">▎</span> LogIQ — AI Observability Engine</b>
+      <br/>
+      <sub>Full-stack AI observability platform pairing a Glassmorphism React/Vite dashboard with a Spring Boot REST &amp; WebSocket broker for real-time telemetry, JWT auth, and AI log fixes.</sub>
+      <br/><br/>
+      <code>Spring Boot</code> <code>React</code> <code>Vite</code> <code>Tailwind</code> <code>WebSocket</code> <code>AI</code>
+      <br/><br/>
+      <a href="https://github.com/shan2003034" target="_blank"><b>Frontend Repo ↗</b></a> &nbsp;•&nbsp;
+      <a href="https://github.com/shan2003034" target="_blank"><b>Backend Repo ↗</b></a>
+    </td>
+
+    <!-- PROJECT 02 එක හදපු ගමන් මෙතනට දාමු -->
+    <td width="33.3%" valign="top"></td>
+
+    <!-- PROJECT 03 එක හදපු ගමන් මෙතනට දාමු -->
+    <td width="33.3%" valign="top"></td>
+  </tr>
+</table>
 
 <br/>
 
-<!-- 08. #05 / ACTIVITY & STATS -->
-<p><code>#05 / ACTIVITY &amp; STATS</code> &nbsp; <b>Building in public &amp; GitHub telemetry</b></p>
+
+<!-- 05. #02 / STACK (Tech Arsenal) -->
+<p><code>#02 / STACK</code> &nbsp; <b>My Tech Arsenal</b></p>
+
+<div align="center">
+  <img alt="My Tech Arsenal" src="./assets/dark/tech-arsenal-dark.svg?v=2" width="100%" loading="lazy">
+</div>
+
+
+<!-- 06. #03 / ACTIVITY & STATS -->
+<p><code>#03 / ACTIVITY &amp; STATS</code> &nbsp; <b>Building in public &amp; GitHub telemetry</b></p>
 
 <!-- GitHub Streak -->
 <div align="center">
@@ -50,7 +80,7 @@
 <br/>
 
 <!-- 3D Contribution Graph -->
-<p><code>#06 / 3D CONTRIBUTIONS</code> &nbsp; <b>Isometric commit terrain</b></p>
+<p><code>#04 / 3D CONTRIBUTIONS</code> &nbsp; <b>Isometric commit terrain</b></p>
 
 <div align="center">
   <img src="./profile-3d-contrib/profile-custom.svg" alt="3D Contribution Graph" width="100%" loading="lazy" />
@@ -65,36 +95,12 @@
   </a>
 </div>
 
-<!-- 06. #03 / SELECTED WORK (Borderless 3-Column Row) -->
-<p><code>#03 / SELECTED WORK</code> &nbsp; <b>Platforms &amp; engineering builds</b></p>
 
-<p align="center">
-  <a href="https://github.com/shan2003034?tab=repositories" target="_blank"><img alt="Credit-Guard" src="./assets/projects/credit-guard-dark.svg" width="32%"></a>
-  <a href="https://github.com/shan2003034?tab=repositories" target="_blank"><img alt="MediClinic System" src="./assets/projects/mediclinic-dark.svg" width="32%"></a>
-  <a href="https://github.com/shan2003034?tab=repositories" target="_blank"><img alt="IoT Smart Hub" src="./assets/projects/iot-hub-dark.svg" width="32%"></a>
-</p>
 
-<br/>
 
-<!-- 07. #04 / STACK (Tech Arsenal) -->
-<p><code>#04 / STACK</code> &nbsp; <b>My Tech Arsenal</b></p>
 
-<div align="center">
-  <img alt="My Tech Arsenal" src="./assets/dark/tech-arsenal-dark.svg?v=2" width="100%" loading="lazy">
-</div>
 
-<!-- 08. #05 / BUILDING IN PUBLIC -->
-<p><code>#05 / ACTIVITY</code> &nbsp; <b>Building in public</b></p>
-
-<div align="center">
-  <a href="https://github.com/shan2003034">
-    <img src="./assets/gh-space-shooter.webp" alt="GitHub Contribution Space Shooter" width="100%" />
-  </a>
-</div>
-
-<br/>
-
-<!-- 09. FOOTER CTA BANNER -->
+<!-- 07. FOOTER CTA BANNER -->
 <div align="center">
   <a href="mailto:shangajanayake7@gmail.com">
     <img alt="Let's build it together" src="./assets/dark/cta-footer-dark.svg" width="100%">
