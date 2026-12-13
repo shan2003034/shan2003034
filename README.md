@@ -54,6 +54,20 @@
       <a href="https://github.com/shan2003034/Leafy-Lane-Android-Application" target="_blank"><b>Android App ↗</b></a> &nbsp;•&nbsp;
       <a href="https://github.com/shan2003034/leafylane-android-application-admin-web" target="_blank"><b>Admin Web ↗</b></a>
     </td>
+    <!-- PROJECT 03: LAZY STUDENT AI -->
+    <td width="33.3%" valign="top">
+      <a href="https://github.com/shan2003034/lazy-student-ai-summarizer" target="_blank">
+        <img src="./assets/projects/lazy-student-ai-dark.png" alt="Lazy Student AI — Offline Study Engine" width="100%" />
+      </a>
+      <br/><br/>
+      <b><span style="color:#38BDF8;">▎</span> Lazy Student AI — Offline Study Engine</b>
+      <br/>
+      <sub>100% offline, privacy-first Windows desktop app (Hacktoberfest 2026) turning MP4 videos, MP3 audio, and PDFs into bullet summaries &amp; interactive Q&amp;A flashcards using local Ollama (Gemma 2B) and OpenAI Whisper.</sub>
+      <br/><br/>
+      <code>Spring Boot</code> <code>React</code> <code>Ollama</code> <code>Gemma 2B</code> <code>Whisper</code> <code>SQLite</code>
+      <br/><br/>
+      <a href="https://github.com/shan2003034/lazy-student-ai-summarizer" target="_blank"><b>View on GitHub ↗</b></a>
+    </td>
   </tr>
 </table>
 
